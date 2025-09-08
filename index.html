@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY PORTFOLIO</title>
+    <link rel="stylesheet"href="style.css">
+
+</head>
+<body>
+    <header class="header">
+        <a href="#" class="logo"></a>
+        <nav class="navbar">
+            
+            <a href="#">HOME</a>
+            <a href="#">ABOUT</a>
+            <a href="#">SKILL</a>
+            <a href="#">PORTFOLIO</a>
+            <a href="#">CONTACT</a>
+        </nav>
+    </header>    
+    <section class="home">
+        <div class="home-content">
+            <h3>Hello,It's ME</h3>
+            <h1>KHUSHI SATAV</h1>
+            <h3>And I'm a <span class="text"></span></h3>
+            <p>I am a Btech Student.<br>
+            I have a strong interest in web development, problem-solving, and building user-friendly digital experiences.<br>
+             I'm actively looking for opportunities to grow as a developer and contribute to meaningful projects.</p>
+            
+            <div class="home-sci">
+                <a href="#"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAbpJREFUWEfFlo1NAzEMRt1NYBJgEmASYBJgEtgENoE+dIkSnx074aRGqiroXfz8+fckFz6nC9uX/wBciQifcj5XnJkBwNiDiNyIyK1j7Pv8GyDv23fIlAV4FpGn8Lb+gTcReTlDA+WeCACvXwceR0wYRw0cMM8IAJk/IgvJ31HChPAA8PwreXn2MRPCA8BzL9G0QZKOy0sVlMrQoSMcjzo5LQAynZcz526Q7ZYTQFy3F1sAPxnLm2EAvOOpiApUyN/RADPedxdt95VewZ/3qlEVm50KGmAm9kjZ1vhM1dTQaYCs/HijAcgbFMycWhEtwGzpaYAZ9UyAGQktBWYASEJyqEvCCKDUe5FYTz/dN0Zd1ASIQlBfSgQ5uqtWkE5C2m8741tbMwBRObsAozgeCVATWCswmvt6rlPL7f/a3u+puGuAGiCKXRuS1TLspqI1C7LbzwpAahihArkQybgCsJue3j4QZfFKI6Jv7KbnaCWLQjGjgGncGse6x4y6YxZgWL7RVgyQlxMZAGtn6JzMABQIQFgyysj1AMJVPFrJolYPCKEhrm0jAqyuWtEl3kqWfe+w57IhOMygvugXoHlqIXHQrVIAAAAASUVORK5CYII="/></a>
+                <a href="#"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAe9JREFUWEftltFRxDAMRHWdQCVAJ1AJUAlQCVAJUAnkgXdm41i2c3zcz3kmk7sktp5Wkq1DnHgcTmw/zgDHKHAdEVxXEXFhIfyMiPfl3Vu5pqK7B+AhIu6nVv2DeJwBmQHAy6fiNfbxFANf5c5/V4TfGkAAno4RAIu97lmwhMWBnxfYu4ygB4DnH2UiXt4U72eiwNxbC1kK0QPAcxRAbowfM1xBVABkNTIA6JGRgXEgGHjGopuFOnSsw3qoeDkLgPQY8yQaepNAsA5qct+o0FLAvff38gQ7TW86Kgh+E84WgAzViSNVZMdDM8oPJfQGfA+AkhJjexPTK2oF3gKQoTpengN7vJc6WncaoGVEi+zdF4BQaFeO7VFAZaiMbkGQwFmJKoeGCujQyfZxLysgXhYy5mieP/Pk/C5/2Av45ne0FFCse6XmECpLP5p55lJnpd0ESDO2qrV6v69L0T1V7mzOhGwrlpwz5SYQb1DwXtu3e7+SPwsBzzVpBqC3CbmazRMxUyDbDUc7nr/3RiZ1JAOoS4bFuCTrCMTbt+6ekQGoZChFYqs2S+0YpVfDeC7495sj2OlHp6F/i/G6C1YJeh+oOcN+MEtCbyDwlKHGEgA6Y5K0NbJNKA1ZpsBMxyM1dJ/NjxXMqCseJdu/358BfgBvYoohjBHiVgAAAABJRU5ErkJggg=="/></a>
+                 <a href="#"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAdhJREFUWEfFl4FNxDAMRX2bwCTAJMAkwCTAJLAJbAL3q/tR6vu20/agkVCla5o8298/4WA7j8PO+9sWgCszwx/H55pglgBgswczuzGz22Cz7+M7gLyfniXTKMCzmT2Vq80nvJnZyxEaUOGoABD1axJxxYTNkQ0EIEcGgM2/qh0G3yMTEiICuOTmZJQQEcCHS/vjSfH3TvlRAlh7zKdgUQ6sM+sWBQClo+794Dx2gm+9viUhPgrPixe/X6uF+99Qd9/fd4O19tNUMMgCIKfhM6A+OKNeAKPad7aeB0DqAdEP0IJ6zYjEjIxOWvAAP2KXyisqMBVU64gKAJRr608wdAG6qh8SQKXrrwBaWfsMKIAtAmTEStj/CqA6IdSAd0BE0RRbqS14r9ZsXuBFqCZvKYMSIDjhhpNbjhgR5oWnWZKV7EBr+3qA/iPaJY2JZzs6I7p+8UzAIeQNjaypFWMSVcvTC09/L1AZGT3CZ0Erl8NC0AKerL9vpVZDVwLlev2UWfRKA6p32bNMb3b7ze6O0tQyn+9Lkd7ruhCV6eB16KjVQbP0eFbzUzuvAEDPWxCv5Zkv9ADljTjTgGpvgBAiuh/AeCDE0ZJt+tdspTPPPxspwUU2ihbZHeAXoNBuISqWYgAAAAAASUVORK5CYII="/></a>
+                  <a href="#"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAVJJREFUWEftljFOw0AQRV/OkYIgpaekDVVuQAuUKHQcIHCIoKQiPYcgJR0SLQUpEBRcIGX80RptJoOiRLt2QB7JsmR7///zd3Y8LWqOVs387LWAI+AL+MjpkudAH5gAB4F4BFzlEuEJeAfahvASGOcQYQUcA08O0QNwWoWALvDqEN0V9TCoQoA4psBZRLYA5MxLVQLEcw2cAJ+Asn/OQS7Mve4DuybdAXrFVuo+A+bhcvE8B97C4niBtkNgihtgaNAuwvv7QG7JtFbfSMxKpBJw64iyXCJXIisiUgkQqCzfFBIqB38ilYBNxL9yphQgF5Sh9ltuqB48Vw7jbUgpwGKJXAVtIy5otw/scgqUvTKz4WHpNKjbfkcqBwQoYBuPzrHMImCtuoOSRkDjQOPA33Tg3Gko5WChV+XAEX+mTljOC/HzcjCJn8VY/3Mk2+bXXL8DS42ddiELsU5tAAAAAElFTkSuQmCC"/></a>
+
+            </div>
+        <a href="#" class="btn-box">MORE ABOUT ME</a>
+        </div>
+    </section>
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="WhatsApp Image 2025-06-20 at 12.05.12_a1e538b0.jpg">
+        </div>
+        <div class="about-text">
+            <h2>About<span>ME</span></h2>
+            <h4>web designing!</h4>
+            <p>I am  a B.Tech 2nd-year student:
+
+ I’m currently pursuing my Bachelor of Technology in Information Technology at Acropolis institute of Technology and Research, where I’m building a strong foundation in programming, data structures, and web development. I’m passionate about exploring new technologies and applying them through hands-on projects. So far, I’ve worked on small-scale applications using HTML, CSS, and Python, and I’m actively learning frameworks like React and Node.js. I enjoy collaborating with peers on coding challenges and hackathons, and I’m always eager to grow through real-world experiences and internships.
+
+You can tweak this to reflect your specific interests—whether you're into AI, cybersecurity, app development, or something else entirely. Want help writing a version that highlights your actual projects or skills? I’d love to help shape it with you.
+</p>
+<a href="#" class="btn-box">more about me</a>
+
+        </div>
+    </section>
+    <section>
+        <div class="services" id="services">
+            <div class="container">
+                <h1 class="sub-title">My<span>Services</span></h1>
+                <div class="services-list">
+                    <div>
+                        
+                        
+                        <i class='bx bx-volleyball'></i>
+
+                        <h2>UI/UX design</h2>
+                        <p>- I believe UI/UX is more than pixels—it’s the emotional connection between users and digital experiences.”
+- “With each project, I aim to solve problems, not just decorate screens.”
+</p>
+                        <a href="#" class="read">learn more</a>
+                    </div>
+                    <div>
+                        <i class='bx bx-volleyball'></i>
+                        <h2>WEB  design</h2>
+                        <p>Whether it's a sleek portfolio or a dynamic business site, I focus on creating designs that not only look good but also connect and convert.”</p>
+                        <a href="#" class="read">learn more</a>
+                    </div>
+                    <div>
+                        <i class='bx bx-volleyball'></i>
+                        <h2>Canva design</h2>
+                        <p>Create visually engaging designs using Canva—perfect for social media, brand kits, presentations, and more.”</p>
+                        <a href="#" class="read">learn more</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <h1 class="sub-title">My<span>Skills</span></h1>
+    <section>
+        <div class="container1" id="Skills">
+            <h1 class="heading1">Technical skills</h1>
+            <div class="Technical-bars">
+                <div class="bar"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAhNJREFUWEftlmFqwkAQhXfiRugpqgcpKrXQW1Sphd6i9RaFRtRbFBpppAfRWxTM6jSzbEpMNskkEWyh+0dJNrvfvJk3uyDOPODM+4t/gEoKfD3edqRSIyFEDxE7ANBBxC2lEQDod62kXFy8vOlnnMEGCCfDfrTxR9miGshxpu3X90XZXA3OmURzdvfX8yjKkev5UAZDEO3ZqstZuxKAEKK/d91Ba7/vA+K8aAMlZZeTikoApAAnKppzcgAjO9XB0UDEOyrG9PPGAOFk+EyLIuJlUdR5qhBAKwx10RqHTF3PD9JrWVMQTob0YSZarvx6niOuxEF8xt9QYQLAOA2RASircDZECsB8F7ieP0iukQGI7cbeyDKRoiW3SKU2ydc2e9oANraiqgKEAGOde7tVB8k0VAYwuSxqtVMDm9c1awMESkodmTkP8kTpFRUwqZNs02wFTAtu7g4hihWwWTA6+RbCcdZl7ZdTJ+kGlVXg4WZk2WhKDalKK7bBUCDt2UqnMR4ZAHPmH9knKuiTAET3hSP5tVNspARBbTRhx0YAeV0wFyCGIhD6T8dqXoOiqgZzK0oGY+v7tmD/znHMaNEBAizF4fBEqWt8HKflKgOIK3xnXHRygBx3/HCa23FgrJo59fJ6BLsGaAHjDpLYejUz1b50PV9fZjijEkBywdghUinK95ZzAW3kAk40debUVqDOZr9SgW/KkxowG1D5WAAAAABJRU5ErkJggg=="/>
+                    <div class="info">
+                        <span>python</span>
+                    </div>
+                    <div class="progress-line python">
+                        <span></span>
+                    </div>
+                </div>
+
+                <div class="bar"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAehJREFUWEftl1FuwjAMhu0gre0tykkGJwEeYNxi7BYMHmAnoZxk3SnaTiKeUjVRGpKQdp3QpuURJc7X3/bvgHDnhXe+H/4BrAqsi2LCkR2GTA8B5fs4npoxfQCnIQEQ4fgaRYtfA5ByZO9DKgAEL7sk2oQq0AIgoAwJz52BEJ7lGSJc7JOHYxCA2LQqK5KbXfnzATWFrOqoD4BIQSouEQrYKtgHsCw+54ikOokRn26TJAtWYFmWJwScmABNYCWtB6KGl4sRH2+TJO8FAAD5Lo7GdWqKagNabkProjPAU1UdiGDeXKAAOphUS4FdHFk9xzkLzC91BXAp4PqA8BRcF5E1hy4AVw0FA5htJIyEAK+KSA84gksuK31VVqqLfG3sTMEVQEC16b0+BEDbjjUr1YPrXAaAMjKXDYuzPgU6A8hWWxdF28odNuwF8NmxuOACowkgnyFgCgRvDHgm8x9qwyEAvew41IZvAuitJNwQETLO8WybaiJYLT2wOSDM5BwRv7tcsCuA2Qc1EHH4IKRHOTdszdIbwHCzgEa0b/G5qPdZbuayJ4GaI7bzN/8XGBVfj+eAlZud4TpzE0A/KGBEcRFjM06UannPxbNbPNts7z4fcCcAM5AEsr10AlSqt3wLIPSSH1PgTwB8ASa0OjBAvI2vAAAAAElFTkSuQmCC"/>
+                    <div class="info">
+                        <span>HTML</span>
+                    </div>
+                    <div class="progress-line html">
+                        <span></span>
+                    </div>
+                </div>
+                <div class="bar"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAexJREFUWEftl1FygjAQhndDX9SZUm+AJ6kepKgnqZ4EpQdRT1J6Aktn1CeznaChIRASkI4znfK8m3z5d/NvQLjzh3feH/4BKhU47aOA0Iu6LA8h7Qb+dKGvaQB4GxOjTacAAKuBH84dAaKAmPfeLQAtGyjQPQAizHuP4cpJARF0TGNSghMC2DZVBAFmMqcNgChBkC1AsO0/hZMmAKd9sY+Q46Q3fCkdwugDx894Awjj1gBf8YwI8puE/DzqDeeJewlUAIAECErJVYpIpU63AhzSOFJr6Ch/0vfDkYg9pOsFAr7KvL4fVqptLIG+gBOA0iv6AToFMNVThdQAcmWce0DvYjXR1NFqzDGNnW6RsQR1AAS0ZIjlpjxjIq+aCkAGGxbANQDN3VA1G9XIOgEQp5ZeXpBX0d0MUD0HahXQ7bgAUPSIHEE2ZzbOlWFmsmEXgLyRVBnFBpyxGRI+A0JAQGvRE3LYlGzYMIjsAC3t2NUFmwFchM6mIuO41geLUAU8b8yJAtUBs00Mc8AKYLHj64imj2spLoOr4jO5oANA0c+d7LhLAL2WrQAsbwnrf4GsLXGY5u8DO0mS3QzOtlWPkIKt29f6ichg4CHgjKZIEChA2XvB9PSu28OqQF2yBLKd8tcAmqhnir1JgT8B8A2tSzIw0bGLVAAAAABJRU5ErkJggg=="/>
+                    <div class="info">
+                        <span>Css</span>
+                    </div>
+                    <div class="progress-line Css">
+                        <span></span>
+                    </div>
+                </div>
+                <div class="bar"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAATdJREFUWEftV0EOgjAQXJ7Rmz6jN/mJ/KI39dZfCC8RT32G3PoMdcgu2QQNCVC4tBdI2+zOzsyuWNDOq9g5P2UAIwZcDO/EslTe2FpyZACZgcxAZiAzsJSBkkfqhYhO/N4RUUVEeB54H+ey1hvF3ti+ABfDgxO13lgBNWR0Mdy/gM68kRRA6Y1tXQxgA0mbL7CWiABwEwYEAKoFgF8rKQO1Nxb6QxawoL2xCQMw3k3/3rsYYERIgCdWUgakSnxwNPADs4Hkry0BCJChK1SnLGIAFT1ZW1JtKNWNXK/uSCvOBtB5Y49MKVyO6qA5DIfvSH0uA6i/wz5YRQIY7Kp7S1GLbWiPOz0wpT+ql0k5mwGJieC9uTiouFuf411ASOL12/DPoJnanmRAZvZUoLnng3cQIP81252BDyR48yFLRUolAAAAAElFTkSuQmCC"/>
+                    <div class="info">
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="progress-line JavaScript">
+                        <span></span>
+                    </div>
+                </div>
+                <div class="bar"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAhxJREFUWEfdVm1yAUEQ7R65RygSjsAvnAQnwUnISZZfHIGEIvdIplNv6a2JWnZmCFXxZ2vL7PTr915/MD34xw+OT/8HwK6xKH8TdWqr1jSE1ZsysH1dTqrvzcFDAGwaiz4Tlaur1ugxAOrLpMQyqKxa+7sD2NSXCbPMQ7MH0Ks8kBpPeIKLautmF89QM0YD+GgsOkY4IaEpjKdghGX8smrNfGWIApAFZxmD9uP7xLB07+KBbX0pbuZWeFddN6OSCf5IszcsFWS7bSxGItxWD/hSr+eCAUBrN2M0H2LqK6A/B4AAyNoSzWA2ZUSIZjEsBDOgpWYtD7XtXsNCFIAMBFHfqYIkRgZvAND+i6iM4Kd1fq75pPJY7hkj43PlWQggNZ3lIQIXTTqcxTkAVZBH0ybVdbOSZ9AgAMJUxsTTi4QoHTwshycZ+VRzusHQN87JUwggtKxOzxf1CW8ASqVlyRaOJ6I96FZW2HLbGnlT+hE8le7CjuANABfBVCwHP2hQyKASiJF5iWgGw+Gsz1AKAqDlFzpwLskYBED1xPKBSzMTWm6n7w4Dvt4pBKD1r3Ri9yPhnlsNJJTOfwC42VacLpnCE8vS9dEyL2Of7egsAxndqHsnQ5d6NygY+cXK8U9t1aiYPO8USqDGc8vNrQIXEDyBQNoNDVEHu8KlNc0LgAsCl7qdMMva8rN2QzzzOmJUK/Z1c+w5bwZiAxR99wPXuEownr2YqgAAAABJRU5ErkJggg=="/>
+                    <div class="info">
+                        <span>Java</span>
+                    </div>
+                    <div class="progress-line Java">
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+<!--last ka section h-->
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="contact-text">
+            <h2>Contact <span>Me</span></h2>
+            <h4>Let's work Together</h4>
+            <p>“Have a project in mind? Let’s bring it to life together.”<br>
+            “I’m always excited to collaborate—drop a message and let’s make magic.”<br>
+        - “Let’s build something amazing—reach out and say hi.”<br>
+    “You + Me = Unstoppable Ideas. Let’s create.”</p>
+
+                <div class="contact-list">
+                    <li><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAeVJREFUWEftl0F2gkAMhhO6r/UGuqrcwp5Erd5DuYe2eBLpKbCrcgNr1zLpGxAdnIQR0edG9jP5JvnzJyDc+cM7x4cHgJWB9794iIRTAIxSpYKw7Se3LJMFMN6ufwCgcwyK4S1BbIDf9QoQ+tarCSIkCuZtP7pmRiyAyTaeEegSCN+VQWyATdwnD1d5eAwJ1VeuCbMsALAH2QEkTXTCtuFBBwTR4qX3plEmGgxxapWHICKPliqF6BIQHsDQQaqoa14sggAkhBTUBWEBTB0Q0ujj2Q9PFZGBeN4AgLRgja4B0GfOBeEBTB0QRCnRSEpvFYjWkKuFRSuu6wfDTdx58rwpl5EqEBlA8oMzXrUv4UDqHNNLRACnH5wBcrT1skYQKJi3/FnW6JLfuAFyn1i0XkdVzsjdcwUAt7jG2+9PABracGXoKhESd7hK1YYQ2cDcWRYgvwj1VNx/1S82WtEKrNO9UxBKbew0IrNerBlx9qxHhWBgp3c4AU6tWF+QqVvhgBnbmR1zzikJVRpGRf2TRavXLQ6LgRuMaAugXP9csVI/FyO5yZLiWkiKfbA0bHT/o1LLJoEP8raEVbkRufu/7rp2xlKaO55rqtUNLGbAnIKuHr40qHmO7QItujqt1ATk8Wt29wz8A1OebDC2BRPPAAAAAElFTkSuQmCC"/>khushisatav51@gmail.com</li>
+                    <li><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAg1JREFUWEftlk16gjAQhmeg61pPUFxVTlE9iVq9h3oPafEk0lPgrtzA2r2ZPgmkhCT8iPC4aVY8/M2bb+abCcKdF945PjQCWJ3iyW7oR33AVgLMT7HnIn4AwgQAkmAwHnUNUQqgBZdxO4ewApQE7wXCCrD8Ph4y2XnQ5MJo6jp4AAAvo+hMCQPg7SeeI+GHHkio0gOEAbA8H7/kToPBuPC8D4gqAKvM3JKUKiHWhdEoHPpJW3eYAHn+DYBMAa5Qugii4Gk8bRucf1cFYOxOTU8Xwa0Aq3O8IcC1eMhoKjugtvv+XFDMMYbB4GUhJVbs2R9A1U4L6gBtdwN/c0v+rSngN9VAhLR4f/RDfl+H4w3qFgeUAjRVoawQ+fcPDswJnGc1hTa1SoeR2o5RkdsyJxJktCgUaz5BRSuvmqLV09BB6XkzSLEti0CEtEWGM2WO1A6wyvOAWgv6TnKZU8taluyOlQOs9kRUnIxFW4qC5a0Zca3tWsjeZHbUAth+Yqt+/p7jwsQh8FR71kHUAljsJ/KNQPumfcCEyJVsBKBAqIcS3qxDZGxfd2DVh5jaWxoDSIjU31rhEUTk0F42LLUg6yboVQDyx5k7ZsoR7c9u6QVGhOxTXOWnK+v4bgUg1eBFV+J705UlZ4fWALrMIjWEr5YmBGon1ck6AdB/KpoUgMdc8Gx1ob7fC8A1I/of4BfsjD8wlPplnAAAAABJRU5ErkJggg=="/>6266522393</li>
+                </div>
+                <div class="contact-icons">
+                    <a href=""><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAdFJREFUWEftV1FygjAQ3aV+13qC0q/KKYonqVTvod5DKzcRT4H9Kjew9FuznU2LIiQhscw445gZfmCTffveyyYgXHjghfPDDcB1MfD2nQ7ZUx6BDwKSHUAW94LM5LMaA8Nt6vOEponlRcfbNCTECSCElWQZCormvSBhcCjwdU8UldeuARh9bVaItN4JiG1AMOA7Dz9tdhMCzebdYFqOrQPIN8QBHGwDggErKlfhyQAw4Q+L7nNUBGgByACCpEpZeWWX6ov1Fg/9QRMDTKf0wXFgvBdiVpVEau/hyoZ+Lqaa/JfpyhjlH0sAkm6uDYKE/VE4vAPg2wJQ6a8EwC9H+UbBglWd2iArAMfthJmWhTNxEFL0fh/E1ekqE7ZevaRa0ID7QSOAcZ5OCXByZqG6admi239SfVSeBW17QKe/1oRyfyMuLRtMI1k6+o0AOh4MifClBRBa+rUA2tyKpuqNAP7aLHe5SldsZPwQYNK+CDJeSP7pBSP1VgDKtTruDKvkRgmK5M59QXPo6IQ7kYBbMXgQEniPAMS3Gyf9bTRv7ITy6kSyEzokVx/XNnbVmvCEDSIfUALi53CzIRRr1QFjk9jZhC6LusRe13+BS+U3CQoGfgDyXNohevNiQAAAAABJRU5ErkJggg=="/></a>
+                     <a href=""><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAQBJREFUWEftl0ESQ0AQRbvHPio3iB23kJOEcI9wDxI3iVuwixuI7OnULKJQEhOCStVY0jX95vc3H4SVL1y5P0iAyQq4eWISYwcAMpvjJCT/vDGioRFPAnDu6RUQWo1fDRHID1TDmw3ALRKPAE/vGswO4BQpfdrdrABWnuwUhrcWAEFcEtnNe9HWyGYZwfGRWEh4aS5eVqSJNOwCjTKhBFhcgV7TDbgLK9oHWyP+iQn/EiBUdSGDCxWNUCALVV0bkp8/FwLghTx06gUZmN1jmJBsVkJ98IjM/yuA5m4Wfwu6UkoAqYBUQCqwugI8G5jS/hwX+QfoywbhLBAJljE1EuAJnlLJIXFRi6cAAAAASUVORK5CYII="/></a>
+                      <a href=""><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAoBJREFUWEftVr1uE0EQnlm7xgkS/aXCforYL0BNQWFzaXmAVEkaOhq6SDY24jEoYmo6CuwUiHuDcKFC4nbQ7O3F673ZuwVbcsM1trS7s99+3zc/CAf+8MD3w38ArQy8vF+NFUFChKeAkFjJql9XwWxbTlwS6k+6gOXieOCtbXYGAYzvVkkHcQ4Iwx19kiHQ+2lvcCnFEQGc3a2GpPDGHjABzH8NyxgwugMJkjoFomTzAFzMek8n/nkRQPpjfWMOEixnR/1RzKXSHmaxq2BMgBe8jppG0+PB1iNqAFhzJJzzgVmv3+oR6eI0//ocQb3Smj6i0m8Bum8AaCw9qHZBmt/OzWaQKYthI83XHwDghdmL9AwL+GklzWa9/okbIwiAkCbvHg0W0oXGI4gXVl/jcNdo6f3tayA6R4DPRHhekP7WUfhdkkEAsOaNiaRXRGYYw6ouXetf6sn0cf9L9YA0l+MGARSaTvz8fTBn+eIrzorfAJnqwBDJGI3rQ1ZoGtXOWgA+s9EA3NRsZUfInoqBGADEtPkMxJjTSGS1rp8vJdgBgBzAN2lI6z0wsDbMSPS7IEIX7Q7AVsem9GQgaV4C3bsEZ/nq0pbUWjHZpFpVxOpVdGcGrMG4QYmp5gAUZfobAMFC5HVJfngGBNlWyw40sHgAVuuQ2RqqYYaaJn63cyqh6I1gL+BKFxoiOCgD4QrI/1UBWehiXneZ881ZA/Cg5Y6zgJuaTS2+BsCtZm0sxLTmtnjiwOEirppOE8Ux0xAb1p8FyjYufP4oZbdsJlt2fugrJ2d/ag4atHHkiuj/bSo0TsRBBvyoDMS43bq+7da2rGgcydqC73v9n6befYI4OIA/fAD/MJiZVEwAAAAASUVORK5CYII="/></a>
+                       <a href=""><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAcZJREFUWEftlr9OAkEQxr85rPljYmUhJCbexcKSFirfwFYOsDDa+QDCQ0g04YDeh5DSzsTmQE28wmhhAUdlwe2YJcHcPxMhd4KGLS978/3mm9nZJSx40YL1sbwA5UF/D2N+b22or3G6FHDgyDb3BegKwJYUZsEXrYx2GhdEAKA87L0QYdMtyIzjVlq9jAPCA6DbD3kF4jYgRLg2kupB7AAV+2kbGD8GhBgNI62exA4gBSp2vwPw4ZcY4YPGyDfX1ftfAZAi1VH/jFkUwfQGdhpGZvcuDnEZc3nnwLwZlwZmVkmgoDCyEOiOAauT0azv4gUcqNi9ZwBZ9w8kuNjMaN1JeWyzxqBzzzEl1oWDboKoDUIhpIm7DrMeBhIJAIHrfqiQjC1HcNEPEQkAAGmxx7UwyyVoM6XVPO76N85Tgln6xUipnqSjckAyWExcl72wBmRZoXaYK47gnLsMkQH4M5OnIaGQbGjPcjd06ByYswSWkVJzPyknE+utpNaZ7o3IAeoYqR09ADDs3fiPZSwAYd09uVdWACsHVg78SQfKI7PkHyhyvk/n9/TB4d6jOLCm7wX39+rALIiE95Z0x/qfT7JZrualcOAT/w6YMEKKB5AAAAAASUVORK5CYII="/></a>
+                </div>
+        </div>
+
+
+        <div class="contact-form">
+            <form action="">
+                <input type="" placeholder="Enter your name " required>
+                  <input type="email" placeholder="Enter your Email " required>
+                    <input type="" placeholder="Enter your Subject " required>
+                    <textarea name="" id="" cols="40" rows="10" placeholder="Enter your Message" required></textarea>
+                    <input type="submit" value="submit" class="send">
+            </form>
+        </div>
+    </section>
+    <div class="last-text">
+        <p>Developed by Khushi satav @2025</p>
+    </div>
+    <a href="#" class="top"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAPhJREFUWEftlUEOgjAQAHeRO/oDvMEr1J+g8R/gPyT6FH7B0f7A6FldU4SEaFva5UBM2juZ6dBuESZeODEfvIAvMKpAdq3jMIDsGKUF9zCzBSR8FuBFghHowJVgCfTh3c65Es4CKvgYCScBE5wrYS3wAyeoAGHdggUAxBwJKwEV/Em07R/CF4JAwpOrxKCACl7Ok43qFuzudeYqYRTQweUuddfQVcIosL/VBQHmTVaCSu68S2yaA18SooySpW5QDf6CRoJw1YebCnSgViI3wT9DjLkmnYQ2BWz35Qv4Av9dIGwfoAeAOC9S+SA5L3YBZ5LmAy/gC/gCb8/dsCGEeDpxAAAAAElFTkSuQmCC"/></a>
+   
+    
+
+
+
+
+
+
+
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
